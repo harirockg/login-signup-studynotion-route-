@@ -37,7 +37,7 @@ const Template = ({title,desc1,desc2,image,formtype,setIsLoggedIn}) => {
 
         <div className="relative w-11/12 max-w-[450px]">
             <img src={frameImage} 
-            alt="image" 
+            alt="signup" 
             width={558}
             height={584}
             loading="lazy" 
